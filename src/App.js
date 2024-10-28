@@ -5,7 +5,6 @@ import Add from "./components/pages/Add";
 import Edit from "./components/pages/Edit";
 import Home from "./components/pages/Home";
 import Video from "./components/pages/Video";
-
 function App() {
     return (
         <Router>
